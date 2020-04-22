@@ -8,11 +8,13 @@ Each different source needs
 - to be searchable by `sunpy.net.Fido`
 - have a Map class, to potentially fix any bad fits metadata
 
+This is a list of different sources, how they can be search in `Fido`, and the status of their map class:
+
 | Source name   | Fido search   | Map class   |
 | ------------- | ------------- | ----------- |
 | HMI           | VSO           |  |
 | MDI           | VSO           |  |
-| GONG          | ?             |  |
+| GONG          | ?             | https://github.com/dstansby/pfsspy/pull/158 |
 
 ## VSO
 Anything on the VSO can currently be easily searched/downloaded by `sunpy.net.Fido`. A list of instruments on the VSO can be found here: https://sdac.virtualsolar.org/cgi/show_details?keyword=INSTRUMENT. Of interest are:
