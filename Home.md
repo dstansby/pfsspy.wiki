@@ -10,9 +10,9 @@ Each different source needs
 
 This is a list of different sources, how they can be search in `Fido`, and the status of their map class:
 
-| Source name   | Fido search   | Map class   | Notes |
-| ------------- | ------------- | ----------- | ----- |
-| HMI           | VSO           |  | Metadata fixes shown [here](https://docs.sunpy.org/en/stable/generated/gallery/plotting/hmi_synoptic_maps.html#sphx-glr-generated-gallery-plotting-hmi-synoptic-maps-py) |
+| Source name   | Fido search   | Map class   | pfsspy example | Notes |
+| ------------- | ------------- | ----------- | -------------- | ----- |
+| HMI           | VSO           |  | | Metadata fixes shown [here](https://docs.sunpy.org/en/stable/generated/gallery/plotting/hmi_synoptic_maps.html#sphx-glr-generated-gallery-plotting-hmi-synoptic-maps-py) |
 | MDI           | VSO           |  |
 | GONG          | ?             | pfsspy PR [here](https://github.com/dstansby/pfsspy/pull/158) |
 | ADAPT         | ?             |  |
