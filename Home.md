@@ -19,8 +19,4 @@ This is a list of different sources, how they can be search in `Fido`, and the s
 | ADAPT         | ?             |  |
 
 ## VSO
-Anything on the VSO can currently be easily searched/downloaded by `sunpy.net.Fido`. A list of instruments on the VSO can be found here: https://sdac.virtualsolar.org/cgi/show_details?keyword=INSTRUMENT. Of interest are:
-
-- HMI
-- MDI
-- VSM?
+Anything on the VSO can currently be easily searched/downloaded by `sunpy.net.Fido`. A list of the synoptic sources on the VSO is [here](https://sdac.virtualsolar.org/cgi/show_details?extent_type=SYNOPTIC). The supported instruments are HMI, PTMC and IVM.
