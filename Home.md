@@ -10,11 +10,12 @@ Each different source needs
 
 This is a list of different sources, how they can be search in `Fido`, and the status of their map class:
 
-| Source name   | Fido search   | Map class   |
-| ------------- | ------------- | ----------- |
-| HMI           | VSO           |  |
+| Source name   | Fido search   | Map class   | Notes |
+| ------------- | ------------- | ----------- | ----- |
+| HMI           | VSO           |  | Metadata fixes shown [here](https://docs.sunpy.org/en/stable/generated/gallery/plotting/hmi_synoptic_maps.html#sphx-glr-generated-gallery-plotting-hmi-synoptic-maps-py) |
 | MDI           | VSO           |  |
-| GONG          | ?             | https://github.com/dstansby/pfsspy/pull/158 |
+| GONG          | ?             | pfsspy PR [here](https://github.com/dstansby/pfsspy/pull/158) |
+| ADAPT         | ?             |  |
 
 ## VSO
 Anything on the VSO can currently be easily searched/downloaded by `sunpy.net.Fido`. A list of instruments on the VSO can be found here: https://sdac.virtualsolar.org/cgi/show_details?keyword=INSTRUMENT. Of interest are:
