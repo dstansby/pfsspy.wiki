@@ -7,6 +7,7 @@ This is a list of magnetogram sources that should be supported, ideally by SunPy
 Each different source needs
 - to be searchable by `sunpy.net.Fido`
 - have a Map class, to potentially fix any bad fits metadata
+- have an example showing how to search/download/load the map in the [pfsspy example gallery](https://pfsspy.readthedocs.io/en/latest/auto_examples/index.html)
 
 This is a list of different sources, how they can be search in `Fido`, and the status of their map class:
 
