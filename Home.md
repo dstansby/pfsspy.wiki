@@ -15,7 +15,7 @@ This is a list of different sources, how they can be search in `Fido`, and the s
 | ------------- | ------------- | ----------- | -------------- | ----- |
 | HMI           | VSO           |  | | Metadata fixes shown [here](https://docs.sunpy.org/en/stable/generated/gallery/plotting/hmi_synoptic_maps.html#sphx-glr-generated-gallery-plotting-hmi-synoptic-maps-py) |
 | MDI           | VSO           |  |
-| GONG          | ?             | pfsspy PR [here](https://github.com/dstansby/pfsspy/pull/158) |
+| GONG          | ?             | done [here](https://github.com/dstansby/pfsspy/pull/158) |
 | ADAPT         | ?             |  |
 
 ## VSO
