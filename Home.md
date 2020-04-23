@@ -16,7 +16,7 @@ This is a list of different sources, how they can be search in `Fido`, and the s
 | HMI           | JSOC          |  | started [here](https://github.com/dstansby/pfsspy/pull/161) | Metadata fixes shown [here](https://docs.sunpy.org/en/stable/generated/gallery/plotting/hmi_synoptic_maps.html#sphx-glr-generated-gallery-plotting-hmi-synoptic-maps-py) |
 | MDI           | JSOC          |  |
 | GONG          | ?             | done [here](https://github.com/dstansby/pfsspy/pull/158) |
-| ADAPT         | ?             |  |
+| ADAPT         | ?             | done [here](https://github.com/dstansby/pfsspy/pull/167) | [In progress](https://github.com/dstansby/pfsspy/issues/166) |
 
 ## VSO
 Anything on the VSO can currently be easily searched/downloaded by `sunpy.net.Fido`. A list of the synoptic sources on the VSO is [here](https://sdac.virtualsolar.org/cgi/show_details?extent_type=SYNOPTIC). The supported instruments are HMI, PTMC and IVM.
