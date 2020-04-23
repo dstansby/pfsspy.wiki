@@ -13,7 +13,7 @@ This is a list of different sources, how they can be search in `Fido`, and the s
 
 | Source name   | Fido search   | Map class   | pfsspy example | Notes |
 | ------------- | ------------- | ----------- | -------------- | ----- |
-| HMI           | JSOC          |  | started [here](https://github.com/dstansby/pfsspy/pull/161) | Metadata fixes shown [here](https://docs.sunpy.org/en/stable/generated/gallery/plotting/hmi_synoptic_maps.html#sphx-glr-generated-gallery-plotting-hmi-synoptic-maps-py) |
+| HMI           | JSOC          |  | started [here](https://github.com/dstansby/pfsspy/pull/161) | Needs a sunpy PR to prevent clashes with existing `HMIMap` |
 | MDI           | JSOC          |  |
 | GONG          | ?             | done [here](https://github.com/dstansby/pfsspy/pull/158) |
 | ADAPT         | ?             | done [here](https://github.com/dstansby/pfsspy/pull/167) | [In progress](https://github.com/dstansby/pfsspy/issues/166) |
