@@ -13,7 +13,7 @@ This is a list of different sources, how they can be search in `Fido`, and the s
 
 | Source name   | Fido search   | Map class   | pfsspy example | Notes |
 | ------------- | ------------- | ----------- | -------------- | ----- |
-| HMI           | JSOC          | started [here](https://github.com/sunpy/sunpy/pull/4053) | started [here](https://github.com/dstansby/pfsspy/pull/161) |  |
+| HMI           | JSOC          | started [here](https://github.com/sunpy/sunpy/pull/4053) | done [here](https://github.com/dstansby/pfsspy/pull/161) |  |
 | MDI           | JSOC          | started [here](https://github.com/sunpy/sunpy/pull/4054)  | Can copy HMI example when done | 
 | GONG          | [PR](https://github.com/sunpy/sunpy/pull/4055) at sunpy.net | done [here](https://github.com/dstansby/pfsspy/pull/158) |
 | ADAPT         | ?             | [PR here](https://github.com/dstansby/pfsspy/pull/167) | [PR here](https://github.com/dstansby/pfsspy/issues/166) | Map uniform in lat, needs interpolation before input to pfsspy
